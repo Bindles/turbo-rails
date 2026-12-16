@@ -1,0 +1,26 @@
+[package]
+name = "turbo-rails"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+license = "MIT"
+authors = ["Bindles"]
+description = "Server-side Turbo helpers shaped like the turbo-rails gem: turbo-stream tags, turbo-frame tags, request detection and optional axum responses."
+repository = "https://github.com/Bindles/turbo-rails"
+homepage = "https://bindles-rust-ports-7k5h3q.freebuff.site/docs/turbo-rails"
+readme = "README.md"
+keywords = ["rustports", "rust", "rails"]
+categories = ["development-tools"]
+
+[dependencies]
+http = { version = "1" }
+axum = { version = "0.8", optional = true }
+
+[dev-dependencies]
+tokio = { version = "1", features = ["macros", "rt", "rt-multi-thread", "sync", "time"] }
+tower = { version = "0.5", features = ["util"] }
+http-body-util = { version = "0.1" }
+
+[features]
+default = []
+axum = ["dep:axum"]
