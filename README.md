@@ -26,8 +26,6 @@ Not on crates.io yet. Use a git dependency:
 turbo-rails = { git = "https://github.com/Bindles/turbo-rails" }
 ```
 
-Core crate (no web framework dependency):
-
 Add `features = ["axum"]` for the response helpers (`stream_response`,
 `frame_response`, `redirect_to`).
 
